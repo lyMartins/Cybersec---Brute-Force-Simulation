@@ -1,1 +1,2 @@
 # Cybersec---Brute-Force-Simulation
+## Este repositório será desenvolvido gradualmente conforme avanço no estudo e implementação das ferramentas. No momento, registrei apenas uma menção inicial devido à limitação de tempo, mas o projeto seguirá em expansão. Concluí todas as aulas do Bootcamp Santander de Cibersegurança e o conteúdo apresentado foi essencial para estruturar as próximas etapas deste trabalho.
